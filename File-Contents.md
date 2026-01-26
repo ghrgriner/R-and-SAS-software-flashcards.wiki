@@ -1,3 +1,6 @@
+# Card Types
+A given note in Anki flashcard software can create different types of cards. Every row in the txt file in this repository generates an Anki note. Each note currently makes only one card type (`SASCard`). This card type has a programming question on the front (the `Prompt` and/or `SAS_Prompt` fields). The back of the card is the answer to the question with respect to the SAS programming language / statistical environment (the `SAS1` and (perhaps) `SAS2` fields). In the future, more fields and card types may be added (`RCard`, `PyCard`). 
+
 The fields in the file are as follows:
 
 * **Note_Id**: the string `'DS'` and then a unique (random) 6 digit number
