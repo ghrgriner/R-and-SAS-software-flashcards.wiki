@@ -15,7 +15,7 @@ The fields in the file are as follows:
 * **SAS_Cat**: Takes values: `'base'` (n=169), `'macro'` (n=20), `'ods'` (n=13), `'plot'` (n=3), `'stat'` (n=20).  This categorizes the card. A tag is added to the note of the form: `'SAS_' + [value of this variable]`. This is not displayed.
 * **SAS_Tags**: The [tags](https://docs.ankiweb.net/searching.html#tags-decks-cards-and-notes) for the notes, constructed as described in the previous bullet.
 
-### Trademark Notice
+# Trademark Notice
 SAS® is a registered trademarks of SAS Institute Inc. This repository is not affiliated with, endorsed by, or sponsored by SAS Institute Inc.
 
 
