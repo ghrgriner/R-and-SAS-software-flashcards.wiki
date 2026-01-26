@@ -7,6 +7,8 @@ A given note in Anki flashcard software can create different types of cards. Eve
 
 # File Contents
 
+The file is tab-delimited. All fields are quoted with `"`.
+
 The fields in the file are as follows:
 
 * **Note_Id**: the string `'DS'` and then a unique (random) 6 digit number
