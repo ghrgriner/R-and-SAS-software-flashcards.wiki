@@ -37,7 +37,7 @@ The fields in the file are as follows:
 * **Tags**: The [tags](https://docs.ankiweb.net/searching.html#tags-decks-cards-and-notes) for the notes. Cards with the answer populated will have tag `R_include` and/or `SAS_include`, depending on the card type. Two additional tags based on the `SAS_Cat` and `R_Cat` variables are then added, as described in the bullets above.
 
 # Raw Fields
-The fields `Prompt`, `SAS_Prompt`, `SAS1`, and `SAS2` are formatted as HTML. Users who want to inspect the file contents in a spreadsheet will likely prefer to work with the raw text version of these fields. The general idea is that raw text enclosed by backticks is assigned a CSS class using a FONT tag, with `` \` `` used for a literal backtick. A few other characters are also converted to their HTML variants that start with `&`. (Some of these conversions probably aren't necessary, but they're done.)
+The fields `Prompt`, `SAS_Prompt`, `SAS1`, `SAS2`, `R_Prompt`, `R1`, `R2`, and `R_vs_SAS` are formatted as HTML. Users who want to inspect the file contents in a spreadsheet will likely prefer to work with the raw text version of these fields. The general idea is that raw text enclosed by backticks is assigned a CSS class using a FONT tag, with `` \` `` used for a literal backtick. A few other characters are also converted to their HTML variants that start with `&`. (Some of these conversions probably aren't necessary, but they're done.)
 
 To be precise, the mapping from raw text to HTML is:
 * `` \` `` to placeholder (ASCII form field)
