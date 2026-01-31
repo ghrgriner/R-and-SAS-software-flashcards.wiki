@@ -22,6 +22,8 @@ The fields in the file are as follows:
 * **SAS2**: The second answer displayed (if not missing) on cards of type `SASCard`. This is used only if `SAS1` becomes too long.
 * **SAS2_Raw**: The raw text version of `SAS2` (not in Anki deck)
 * **SAS_Cat**: Takes values: `'base'` (n=173), `'base_internal'` (n=5), `'macro'` (n=20), `'ods'` (n=13), `'plot'` (n=3), `'stat'` (n=21), `'stat_internal'` (n=1), `'XTBD'` (n=1), `'XX'` (n=22).  This categorizes the card. Cards where the category contains 'internal' or starts with 'X' have the fields on the back set to empty and do not have the 'SAS_include' tag set. For all cards, a tag is added to the note of the form: `'SAS_' + [value of this variable]`. This is not displayed.
+* **R_Prompt**: If non-missing, this will be the second field on the front of cards of type `RCard`.
+* **R_Prompt_Raw**: The raw text version of `R_Prompt` (not in Anki deck)
 * **R1**: The first answer displayed on cards of type `RCard`
 * **R1_Raw**: The raw text version of `R1` (not in Anki deck)
 * **R2**: The second answer displayed (if not missing) on cards of type `RCard`. This is used only if `R1` becomes too long.
