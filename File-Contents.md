@@ -17,7 +17,7 @@ The fields in the file are as follows:
 * **Note_Id**: the string `'DS'` and then a unique (random) 6 digit number
 * **Prompt**: If `SAS_Show_Prompt == 'Y'`, this will be the first field displayed on `SASCard` card types.
 * **Prompt_Raw**: The raw text version of `Prompt` (not in Anki deck)
-* **SAS_Show_Prompt**: `'Y'` or `''`. If `'Y'` then `Prompt` will be the first field on the front of the card (for `SASCard` card types). If `''`, it's not displayed. This occurs if `Prompt` contains syntax specific to R. When that happens, the question has been rewritten in a more relevant manner (or been replaced by a related question) and put in `SAS_Prompt`. Sometimes `Prompt` is shown and `SAS_Prompt` is not empty (and therefore also shown).
+* **SAS_Show_Prompt**: `'Y'` or `''`. If `''`, then `Prompt` is not displayed on the front of `SASCard` card types. This occurs if `Prompt` contains R syntax or R-specific topics. When that happens and when possible, the question has been rewritten in a more relevant manner (or been replaced by a related question) and put in `SAS_Prompt`.
 * **SAS_Prompt**: If non-missing, this is displayed on the front of the card either in place of or below `Prompt` on cards of type `SASCard`.
 * **SAS_Prompt_Raw**: The raw text version of `SAS_Prompt` (not in Anki deck)
 * **SAS1**: The first answer displayed on cards of type `SASCard`
