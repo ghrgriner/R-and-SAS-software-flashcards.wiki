@@ -5,6 +5,9 @@ SAS® is a registered trademarks of SAS Institute Inc. This repository is not af
 
 A given note in Anki flashcard software can create different types of cards. Every row in the txt file in this repository generates an Anki note. Each note makes two card types (`SASCard` and `RCard`). The `RCard` type is for studying only R (i.e., the back side gives the answer with respect to the R language). The `SASCard` type is for studying only the SAS language. Users could of course modify one of these card types and show the answers for both languages on the back.  
 
+# Filter To Use
+The deck should be filtered for use, by either `card:Rcard tag:R_include` or `card:SASCard tag:SAS_include`. This is because (1) not all questions apply to both card types, and (2) even if the question is applicable, I might not have written the answer or cleaned it up enough to share. Generally, the cards of type `SASCard` are mostly complete.
+
 # File Contents
 
 The file is tab-delimited. All fields are quoted with `"`.
