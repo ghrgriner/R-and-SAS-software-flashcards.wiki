@@ -36,6 +36,8 @@ The fields in the file are as follows:
 * **SAS1_Raw**: The raw text version of `SAS1` (not in Anki deck)
 * **SAS2**: The second answer displayed (if not missing) on cards of type `SASCard`. This is used only if `SAS1` becomes too long.
 * **SAS2_Raw**: The raw text version of `SAS2` (not in Anki deck)
+* **SAS_Refs**: References cited (if applicable) in `SAS1` and `SAS2`.
+* **SAS_Refs_Raw**: The raw text version of `SAS_Refs` (not in Anki deck)
 * **SAS_Cat**: Takes values: 'base' (n=173), 'base_internal' (n=5), 'macro' (n=20), 'ods' (n=13), 'plot' (n=3), 'stat' (n=21), 'stat_internal' (n=1), 'XTBD' (n=1), 'XX' (n=22).  This categorizes the card. Cards where the category contains 'internal' or starts with 'X' have the fields on the back set to empty and do not have the 'SAS_include' tag set. For all cards, a tag is added to the note of the form: `'SAS_' + [value of this variable]`. This is not displayed.
 * **R_Prompt**: If non-missing, this will be the second field on the front of cards of type `RCard`.
 * **R_Prompt_Raw**: The raw text version of `R_Prompt` (not in Anki deck)
@@ -49,7 +51,7 @@ The fields in the file are as follows:
 * **Tags**: The [tags](https://docs.ankiweb.net/searching.html#tags-decks-cards-and-notes) for the notes. Cards with the answer populated will have tag `R_include` and/or `SAS_include`, depending on the card type. Two additional tags based on the `SAS_Cat` and `R_Cat` variables are then added, as described in the bullets above.
 
 # Raw Fields
-The fields `Prompt`, `SAS_Prompt`, `SAS1`, `SAS2`, `R_Prompt`, `R1`, `R2`, and `R_vs_SAS` are formatted as HTML. Users who want to inspect the file contents in a spreadsheet will likely prefer to work with the raw text version of these fields. The general idea is that raw text enclosed by backticks is assigned a CSS class using a FONT tag, with `` \` `` used for a literal backtick. A few other characters are also converted to their HTML variants that start with `&`. (Some of these conversions probably aren't necessary, but they're done.)
+The fields `Prompt`, `SAS_Prompt`, `SAS1`, `SAS2`, `SAS_Refs`, `R_Prompt`, `R1`, `R2`,and `R_vs_SAS` are formatted as HTML. Users who want to inspect the file contents in a spreadsheet will likely prefer to work with the raw text version of these fields. The general idea is that raw text enclosed by backticks is assigned a CSS class using a FONT tag, with `` \` `` used for a literal backtick. A few other characters are also converted to their HTML variants that start with `&`. (Some of these conversions probably aren't necessary, but they're done.)
 
 To be precise, the mapping from raw text to HTML is:
 * `` \` `` to placeholder (ASCII form field)
@@ -61,3 +63,5 @@ To be precise, the mapping from raw text to HTML is:
 * newline to `<br>`
 * `` `text` `` to ``<font class=dscode>text</font>``
 * placeholder to `` ` ``
+
+The `SAS_Refs_Raw` field also contains some strings starting with `'SAS_REF_'`. These are replaced by the full citation in the `SAS_Refs` field.
