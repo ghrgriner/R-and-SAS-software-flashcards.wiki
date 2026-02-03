@@ -14,7 +14,7 @@ The deck should be filtered for use, by either `card:Rcard tag:R_include` or `ca
 * The formatting is sometimes inconsistent. For the most part, syntax from the SAS software itself (function names, statements, etc.) is in capital letters, and dataset names / variable names are in lower case. Code examples are given a CSS style of 'dscode'. Large blocks of code use the same capitalization conventions (although I tend to use lower-case when writing actual programs). Each line is given this CSS class separately. Users can modify the appearance of this style in the usual manner in Anki.
 * There's a mix of the first person and the 'royal we' in some of the deck recommendations.
 * The abbreviation 'TBD' is often used in the notes to indicate places where I would like to add more information or am unsure of some functionality. However, I might never add the information. 
-* There are some code snippets where I omit the `data=input-set` option from a PROC call. I wouldn't recommend this in practice.
+* There are some code snippets where I omit the `DATA=input_set` option from a PROC call. I wouldn't recommend this in practice.
 * Sometimes I repeat information on one note that I also have on another note in order to provide the whole picture but also keep the card simple enough to review. In this case, the paragraph is marked with a preceding '†' and I don't consider the marked paragraph part of the card answer. Sometimes I add information to a card that is useful but that I don't consider part of the 
 card answer that is on no other card. These paragraphs are marked with a preceding '°'.
 * The deck is randomly sorted. I might assign a meaningful order in the future.
