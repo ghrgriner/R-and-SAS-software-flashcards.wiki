@@ -46,6 +46,7 @@ The fields in the file are as follows:
 * **R1_Raw**: The raw text version of `R1` (not in Anki deck)
 * **R2**: The second answer displayed (if not missing) on cards of type `RCard`. This is used only if `R1` becomes too long.
 * **R2_Raw**: The raw text version of `R2` (not in Anki deck)
+* **R_Refs**: References cited or source of the information in `R1` and `R2`. This is typically a line with a citation followed by a line giving a more detailed location, like the name of the vignette or man page with the information. Man pages are cited as just `?topic`, since that's the syntax to load the page (as long as the package with the topic has its namespace loaded).
 * **R_Cat**: Takes values: 'base' (n=150), 'base_internal' (n=1), 'base_low' (n=6), 'meta' (n=15), 'plot' (n=5), 'stat' (n=26), 'string' (n=14), 'tidy' (n=46), 'XD' (n=5), 'XS' (n=51), 'XTBD_display' (n=10). The 'XD' cards are where the (suppressed) answer had been duplicated on other cards, and the 'XS' category are questions specific to the SAS language. Cards where the category starts with 'X' have the fields on the back set to empty and do not have the 'R_include' tag set. For all cards, a tag is added to the note of the form: `'R_' + [value of this variable]`. This is not displayed.
 * **R_vs_SAS**: This field is only for special points of emphasis and is rarely populated (n=7). For example, both languages store dates as numbers, but the origin day 0 differs. This field is on the back of both card types.
 * **R_vs_SAS_Raw**: The raw text version of `R_vs_SAS` (not in Anki deck)
