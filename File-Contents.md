@@ -3,10 +3,12 @@ SAS® is a registered trademarks of SAS Institute Inc. This repository is not af
 
 # Card Types
 
-A given note in Anki flashcard software can create different types of cards. Every row in the txt file in this repository generates an Anki note. Each note makes two card types (`SASCard` and `RCard`). The `RCard` type is for studying only R (i.e., the back side gives the answer with respect to the R language). The `SASCard` type is for studying only the SAS language. Users could of course modify one of these card types and show the answers for both languages on the back.  
+A given note in Anki flashcard software can create different types of cards. Every row in the txt file in this repository generates an Anki note. Each note makes two card types (`SASCard` and `RCard`). The `RCard` type is for studying only R (i.e., the back side gives the answer with respect to the R language). The `SASCard` type is for studying only the SAS language. Users could of course modify one of these card types and show the answers for both languages on the back.
+
+The deck available on AnkiWeb also has a note type `DSPL_Notice` and a card type `NoticeCard`. These contain the generated copyright and permission notices for the four relevant R packages released under a MIT license. However, in this repository, the generated notices are in the LICENSE.txt file. See that file for further details. 
 
 # Filter To Use
-The deck should be filtered for use, by either `card:Rcard tag:R_include` or `card:SASCard tag:SAS_include`. Alternatively, users can suspend cards where `(card:Rcard -tag:R_include) OR (card:SASCard -tag:SAS_include)`. This is because (1) not all questions apply to both card types, and (2) even if the question is applicable, I might not have written the answer or cleaned it up enough to share. Generally, the cards of type `SASCard` are mostly complete.
+The deck should be filtered for use, by either `card:Rcard tag:R_include` or `card:SASCard tag:SAS_include`. Alternatively, users can suspend cards where `(card:Rcard -tag:R_include) OR (card:SASCard -tag:SAS_include)`. This is because (1) not all questions apply to both card types, and (2) even if the question is applicable, I might not have written the answer or cleaned it up enough to share. Generally, the cards of type `SASCard` are mostly complete. Of course, also read the card types of type `NoticeCard` if using the deck from AnkiWeb.
 
 # Additional Details
 
